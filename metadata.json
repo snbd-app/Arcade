@@ -1,0 +1,277 @@
+{
+  "sounds" : [
+    {
+      "name" : "Coin",
+      "color" : "F2C230",
+      "image" : "🪙",
+      "audioSource" : "[sfx_coin_single1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A coin pickup chime.",
+      "customSortIndex" : 0
+    },
+    {
+      "name" : "Coin 2",
+      "color" : "E0A820",
+      "image" : "🪙",
+      "audioSource" : "[sfx_coin_single6](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A coin pickup chime, another take.",
+      "customSortIndex" : 1
+    },
+    {
+      "name" : "Jump",
+      "color" : "4CAF50",
+      "image" : "🦘",
+      "audioSource" : "[sfx_movement_jump8](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A springy jump.",
+      "customSortIndex" : 2
+    },
+    {
+      "name" : "Jump 2",
+      "color" : "3D8B40",
+      "image" : "🦘",
+      "audioSource" : "[sfx_movement_jump7](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A springy jump, another take.",
+      "customSortIndex" : 3
+    },
+    {
+      "name" : "Power Up",
+      "color" : "FFB300",
+      "image" : "⭐",
+      "audioSource" : "[sfx_sounds_powerup2](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A rising power-up.",
+      "customSortIndex" : 4
+    },
+    {
+      "name" : "Power Up 2",
+      "color" : "F59E0B",
+      "image" : "⭐",
+      "audioSource" : "[sfx_sounds_powerup12](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A rising power-up, another take.",
+      "customSortIndex" : 5
+    },
+    {
+      "name" : "Extra Life",
+      "color" : "E53950",
+      "image" : "❤️",
+      "audioSource" : "[sfx_sounds_powerup8](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A short rising jingle for an extra life.",
+      "customSortIndex" : 6
+    },
+    {
+      "name" : "Extra Life 2",
+      "color" : "C62E45",
+      "image" : "❤️",
+      "audioSource" : "[sfx_sounds_powerup5](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A short rising jingle for an extra life, another take.",
+      "customSortIndex" : 7
+    },
+    {
+      "name" : "Laser",
+      "color" : "00C2D1",
+      "image" : "✨",
+      "audioSource" : "[sfx_wpn_laser9](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A single laser shot.",
+      "customSortIndex" : 8
+    },
+    {
+      "name" : "Laser 2",
+      "color" : "0098A6",
+      "image" : "✨",
+      "audioSource" : "[sfx_wpn_laser1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A single laser shot, another take.",
+      "customSortIndex" : 9
+    },
+    {
+      "name" : "Hit",
+      "color" : "E8541E",
+      "image" : "💢",
+      "audioSource" : "[sfx_damage_hit3](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A quick damage hit.",
+      "customSortIndex" : 10
+    },
+    {
+      "name" : "Hit 2",
+      "color" : "C2421A",
+      "image" : "💢",
+      "audioSource" : "[sfx_sounds_damage1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A quick damage hit, another take.",
+      "customSortIndex" : 11
+    },
+    {
+      "name" : "8-bit Blast",
+      "color" : "FF6F00",
+      "image" : "💥",
+      "audioSource" : "[sfx_exp_short_hard1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A short 8-bit explosion.",
+      "customSortIndex" : 12
+    },
+    {
+      "name" : "Blast 2",
+      "color" : "D95B00",
+      "image" : "💥",
+      "audioSource" : "[sfx_exp_short_hard8](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A short 8-bit explosion, another take.",
+      "customSortIndex" : 13
+    },
+    {
+      "name" : "Select",
+      "color" : "7C4DFF",
+      "image" : "👆",
+      "audioSource" : "[sfx_menu_select1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A menu select blip.",
+      "customSortIndex" : 14
+    },
+    {
+      "name" : "Select 2",
+      "color" : "6538D9",
+      "image" : "👆",
+      "audioSource" : "[sfx_menu_select5](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A menu select blip, another take.",
+      "customSortIndex" : 15
+    },
+    {
+      "name" : "Pause",
+      "color" : "607D8B",
+      "image" : "⏸️",
+      "audioSource" : "[sfx_sounds_pause1_in](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "The game pauses.",
+      "customSortIndex" : 16
+    },
+    {
+      "name" : "Pause 2",
+      "color" : "4E6672",
+      "image" : "⏸️",
+      "audioSource" : "[sfx_sounds_pause4_in](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "The game pauses, another take.",
+      "customSortIndex" : 17
+    },
+    {
+      "name" : "Warp",
+      "color" : "3F51B5",
+      "image" : "🌀",
+      "audioSource" : "[sfx_movement_portal1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "Warping through a portal.",
+      "customSortIndex" : 18
+    },
+    {
+      "name" : "Warp 2",
+      "color" : "303F9F",
+      "image" : "🌀",
+      "audioSource" : "[sfx_movement_portal6](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "Warping through a portal, another take.",
+      "customSortIndex" : 19
+    },
+    {
+      "name" : "Low Health",
+      "color" : "B71C1C",
+      "image" : "💔",
+      "audioSource" : "[sfx_alarm_loop1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Looped twice and leveled.",
+      "description" : "The low-health alarm.",
+      "customSortIndex" : 20
+    },
+    {
+      "name" : "Low Health 2",
+      "color" : "961616",
+      "image" : "💔",
+      "audioSource" : "[sfx_alarm_loop5](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Looped twice and leveled.",
+      "description" : "The low-health alarm, another take.",
+      "customSortIndex" : 21
+    },
+    {
+      "name" : "Victory",
+      "color" : "FFC107",
+      "image" : "🏆",
+      "audioSource" : "[sfx_sounds_fanfare1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A short victory fanfare.",
+      "customSortIndex" : 22
+    },
+    {
+      "name" : "Victory 2",
+      "color" : "E6A800",
+      "image" : "🏆",
+      "audioSource" : "[sfx_sounds_fanfare3](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A short victory fanfare, another take.",
+      "customSortIndex" : 23
+    },
+    {
+      "name" : "Ladder",
+      "color" : "8D6E63",
+      "image" : "🪜",
+      "audioSource" : "[sfx_movement_ladder1loop](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Looped three times and leveled.",
+      "description" : "Climbing a ladder.",
+      "customSortIndex" : 24
+    },
+    {
+      "name" : "Robot",
+      "color" : "78909C",
+      "image" : "🤖",
+      "audioSource" : "[sfx_deathscream_robot1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A robot powering down for good.",
+      "customSortIndex" : 25
+    },
+    {
+      "name" : "Bleep",
+      "color" : "26A69A",
+      "image" : "🔹",
+      "audioSource" : "[sfx_sounds_Blip2](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A tiny bleep.",
+      "customSortIndex" : 26
+    },
+    {
+      "name" : "Falling",
+      "color" : "5C6BC0",
+      "image" : "⬇️",
+      "audioSource" : "[sfx_sounds_falling1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "Falling off the edge.",
+      "customSortIndex" : 27
+    },
+    {
+      "name" : "Power On",
+      "color" : "43A047",
+      "image" : "🔋",
+      "audioSource" : "[sfx_sound_poweron](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A machine powering on.",
+      "customSortIndex" : 28
+    },
+    {
+      "name" : "Power Down",
+      "color" : "546E7A",
+      "image" : "🪫",
+      "audioSource" : "[sfx_sound_shutdown1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A machine shutting down.",
+      "customSortIndex" : 29
+    },
+    {
+      "name" : "Missile",
+      "color" : "D84315",
+      "image" : "🚀",
+      "audioSource" : "[sfx_wpn_missilelaunch](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A missile launching.",
+      "customSortIndex" : 30
+    },
+    {
+      "name" : "Error",
+      "color" : "AD1457",
+      "image" : "❌",
+      "audioSource" : "[sfx_sounds_error1](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A wrong-move buzz.",
+      "customSortIndex" : 31
+    },
+    {
+      "name" : "Sparkle",
+      "color" : "29B6F6",
+      "image" : "💎",
+      "audioSource" : "[sfx_sound_bling](https://opengameart.org/content/512-sound-effects-8-bit-style) by [Juhani Junkala](https://opengameart.org/users/subspaceaudio) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled.",
+      "description" : "A bright sparkle.",
+      "customSortIndex" : 32
+    }
+  ],
+  "sorts" : "[{\"sortValue\":\"customSortIndex\",\"isForward\":true}]",
+  "name" : "Arcade",
+  "image" : "png",
+  "color" : "2D1E5C",
+  "duration" : 21,
+  "size" : 470713,
+  "audioSource" : "Various",
+  "imageSource" : "Original pixel art made for Aubo (a coin, a heart and a star). Public domain.",
+  "description" : "Retro video game sounds: coins, jumps, power-ups, lasers, blasts and fanfares in 8-bit style, with alternate takes to pick from."
+}
